@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patch Tuesday Data 2021–present</title>
+<meta name="description" content="Open dataset and dashboard of Microsoft Patch Tuesday vulnerabilities, 2021 to present, built from MSRC data.">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+  :root { --bg:#fff; --fg:#1b1f24; --mut:#5b6670; --line:#e3e7eb; --card:#f6f8fa; --a:#2a6fdb; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f1318; --fg:#e6eaee; --mut:#9aa6b2; --line:#252c34; --card:#171c23; --a:#6aa3ff; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--fg); }
+  main { max-width:1040px; margin:0 auto; padding:28px 18px 60px; }
+  h1 { font-size:28px; margin:0 0 6px; } h2 { font-size:19px; margin:34px 0 6px; }
+  p.sub, .note { color:var(--mut); margin:4px 0 14px; } .note { font-size:13px; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; margin:18px 0; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+  .stat b { display:block; font-size:24px; } .stat span { color:var(--mut); font-size:13px; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; }
+  .chart { position:relative; height:320px; }
+  table { border-collapse:collapse; width:100%; font-size:14px; }
+  th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); } td.n, th.n { text-align:right; }
+  select, a.btn { font:inherit; padding:6px 10px; border:1px solid var(--line); background:var(--bg); color:var(--fg); border-radius:8px; }
+  a.btn { display:inline-block; text-decoration:none; color:var(--a); margin:0 8px 8px 0; }
+  a { color:var(--a); } footer { margin-top:40px; color:var(--mut); font-size:13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Patch Tuesday Data, 2021–present</h1>
+  <p class="sub">An open dataset and dashboard of Microsoft's monthly security releases. Updated automatically after each Patch Tuesday.</p>
+  <p>
+    <a class="btn" href="data/patch_tuesday_cves.csv">Download CSV</a>
+    <a class="btn" href="data/summary.json">Summary JSON</a>
+    <a class="btn" id="repo" href="#">GitHub repository</a>
+  </p>
+  <div class="stats" id="stats"></div>
+
+  <h2>CVEs per month, by severity</h2>
+  <div class="box"><div class="chart"><canvas id="cMonth"></canvas></div></div>
+
+  <h2>Impact type per year</h2>
+  <div class="box"><div class="chart"><canvas id="cImpact"></canvas></div></div>
+
+  <h2>Exploited at release, per month</h2>
+  <p class="note">CVEs Microsoft marked as exploited in the wild on release day (zero-days), plus those later added to CISA KEV.</p>
+  <div class="box"><div class="chart"><canvas id="cExp"></canvas></div></div>
+
+  <h2>Most affected components</h2>
+  <p class="note">Component is derived from the CVE title (heuristic).</p>
+  <p>Year: <select id="yearSel"></select></p>
+  <div class="box"><table id="comp"></table></div>
+
+  <h2>Time from patch to CISA KEV listing</h2>
+  <p class="note" id="kevNote"></p>
+  <div class="box"><div class="chart"><canvas id="cKev"></canvas></div></div>
+
+  <h2>Does Microsoft's Exploitability rating hold up?</h2>
+  <p class="note">Share of CVEs per rating that were exploited at release or later listed in KEV. Recent years have had less time to be listed, so compare with care.</p>
+  <div class="box"><table id="ei"></table></div>
+
+  <footer>
+    Source: Microsoft Security Response Center (MSRC) CVRF API; CISA Known Exploited Vulnerabilities catalog; FIRST EPSS.
+    Not affiliated with or endorsed by Microsoft. Scope: Microsoft CVEs only; Edge/Chromium and Azure Linux entries are excluded.
+    <span id="gen"></span>
+  </footer>
+</main>
+<script>
+const COLORS = { Critical:'#d1423f', Important:'#e8963a', Moderate:'#d8c13a', Low:'#6aa84f', Unrated:'#8b949e' };
+const PAL = ['#2a6fdb','#d1423f','#e8963a','#3a9d7a','#8e5bd1','#d8c13a','#5b6670','#c44f9c'];
+const css = k => getComputedStyle(document.documentElement).getPropertyValue(k).trim();
+Chart.defaults.color = css('--mut'); Chart.defaults.borderColor = css('--line');
+const opts = (stack) => ({ responsive:true, maintainAspectRatio:false,
+  scales:{ x:{ stacked:stack, ticks:{ maxTicksLimit:14 } }, y:{ stacked:stack, beginAtZero:true } }, plugins:{ legend:{ position:'bottom' } } });
+const fmt = n => n.toLocaleString();
+const pct = (a,b) => b ? (100*a/b).toFixed(1)+'%' : '–';
+
+fetch('data/summary.json').then(r => r.json()).then(s => {
+  const M = s.months, Y = s.years;
+  const exp = M.reduce((a,m)=>a+m.exploited,0), crit = M.reduce((a,m)=>a+(m.severity.Critical||0),0);
+  document.getElementById('stats').innerHTML = [
+    [fmt(s.total_cves),'CVEs analysed'], [M.length,'monthly releases'],
+    [fmt(crit),'rated Critical'], [fmt(exp),'exploited at release'],
+    [s.kev.median_days ?? '–','median days patch → KEV']
+  ].map(([b,l])=>`<div class="stat"><b>${b}</b><span>${l}</span></div>`).join('');
+  document.getElementById('gen').textContent = 'Data generated ' + s.generated.slice(0,10) + '.';
+
+  const labels = M.map(m=>m.id);
+  const sevs = ['Critical','Important','Moderate','Low','Unrated'];
+  new Chart('cMonth', { type:'bar', data:{ labels, datasets: sevs.map(k=>({ label:k, backgroundColor:COLORS[k], data:M.map(m=>m.severity[k]||0) })) }, options:opts(true) });
+
+  const yrs = Object.keys(Y);
+  const imps = [...new Set(yrs.flatMap(y=>Object.keys(Y[y].impact)))].sort((a,b)=>
+    yrs.reduce((t,y)=>t+(Y[y].impact[b]||0),0) - yrs.reduce((t,y)=>t+(Y[y].impact[a]||0),0));
+  new Chart('cImpact', { type:'bar', data:{ labels:yrs, datasets: imps.map((k,i)=>({ label:k, backgroundColor:PAL[i%PAL.length], data:yrs.map(y=>Y[y].impact[k]||0) })) }, options:opts(true) });
+
+  new Chart('cExp', { type:'bar', data:{ labels, datasets:[
+    { label:'Exploited at release', backgroundColor:'#d1423f', data:M.map(m=>m.exploited) },
+    { label:'In CISA KEV (any time)', backgroundColor:'#2a6fdb', data:M.map(m=>m.kev) } ] }, options:opts(false) });
+
+  const sel = document.getElementById('yearSel');
+  yrs.slice().reverse().forEach(y=>sel.add(new Option(y,y)));
+  const draw = () => { const y = sel.value, tot = Y[y].total;
+    document.getElementById('comp').innerHTML = '<tr><th>Component</th><th class="n">CVEs</th><th class="n">Share of year</th></tr>' +
+      Y[y].top_components.map(([c,n])=>`<tr><td>${c.replace(/</g,'&lt;')}</td><td class="n">${n}</td><td class="n">${pct(n,tot)}</td></tr>`).join(''); };
+  sel.onchange = draw; draw();
+
+  const kb = s.kev.buckets;
+  document.getElementById('kevNote').textContent = s.kev.n
+    ? `${s.kev.n} Patch Tuesday CVEs appear in CISA KEV. Negative values mean they were already being exploited before the patch.`
+    : 'KEV data was not available in this build.';
+  new Chart('cKev', { type:'bar', data:{ labels:Object.keys(kb), datasets:[{ label:'CVEs', backgroundColor:'#2a6fdb', data:Object.values(kb) }] }, options:{...opts(false), plugins:{ legend:{ display:false } } } });
+
+  document.getElementById('ei').innerHTML = '<tr><th>Exploitability rating</th><th class="n">CVEs</th><th class="n">Exploited at release</th><th class="n">In KEV</th><th class="n">KEV rate</th></tr>' +
+    s.exploitability.map(e=>`<tr><td>${e.label}</td><td class="n">${fmt(e.n)}</td><td class="n">${e.exploited_at_release}</td><td class="n">${e.kev}</td><td class="n">${pct(e.kev,e.n)}</td></tr>`).join('');
+}).catch(e => { document.querySelector('main').insertAdjacentHTML('beforeend','<p>Could not load data: '+e+'</p>'); });
+
+// link back to the repo when hosted at <user>.github.io/<repo>/
+(() => { const m = location.hostname.match(/^(.+)\.github\.io$/), p = location.pathname.split('/')[1];
+  document.getElementById('repo').href = m && p ? `https://github.com/${m[1]}/${p}` : 'https://github.com/'; })();
+</script>
+</body>
+</html>
