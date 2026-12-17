@@ -1,0 +1,2107 @@
+{
+ "generated": "2026-12-17T00:30:02+00:00",
+ "scope": "Microsoft CVEs only (Edge/Chromium and Azure Linux entries excluded)",
+ "total_cves": 11874,
+ "excluded": 27855,
+ "months": [
+  {
+   "id": "2021-Jan",
+   "date": "2021-01-12",
+   "total": 82,
+   "severity": {
+    "Important": 73,
+    "Critical": 9
+   },
+   "impact": {
+    "Elevation of Privilege": 34,
+    "Spoofing": 4,
+    "Information Disclosure": 11,
+    "Remote Code Execution": 23,
+    "Security Feature Bypass": 5,
+    "Denial of Service": 4,
+    "Tampering": 1
+   },
+   "exploited": 1,
+   "disclosed": 1,
+   "kev": 1
+  },
+  {
+   "id": "2021-Feb",
+   "date": "2021-02-09",
+   "total": 56,
+   "severity": {
+    "Critical": 11,
+    "Important": 43,
+    "Moderate": 2
+   },
+   "impact": {
+    "Remote Code Execution": 21,
+    "Denial of Service": 7,
+    "Spoofing": 5,
+    "Elevation of Privilege": 12,
+    "Security Feature Bypass": 3,
+    "Information Disclosure": 8
+   },
+   "exploited": 1,
+   "disclosed": 6,
+   "kev": 1
+  },
+  {
+   "id": "2021-Mar",
+   "date": "2021-03-09",
+   "total": 90,
+   "severity": {
+    "Important": 76,
+    "Critical": 14
+   },
+   "impact": {
+    "Elevation of Privilege": 30,
+    "Remote Code Execution": 46,
+    "Information Disclosure": 6,
+    "Spoofing": 1,
+    "Denial of Service": 4,
+    "Security Feature Bypass": 3
+   },
+   "exploited": 7,
+   "disclosed": 2,
+   "kev": 7
+  },
+  {
+   "id": "2021-Apr",
+   "date": "2021-04-13",
+   "total": 108,
+   "severity": {
+    "Important": 88,
+    "Critical": 19,
+    "Moderate": 1
+   },
+   "impact": {
+    "Information Disclosure": 17,
+    "Elevation of Privilege": 19,
+    "Remote Code Execution": 56,
+    "Security Feature Bypass": 5,
+    "Spoofing": 2,
+    "Denial of Service": 9
+   },
+   "exploited": 1,
+   "disclosed": 4,
+   "kev": 1
+  },
+  {
+   "id": "2021-May",
+   "date": "2021-05-11",
+   "total": 55,
+   "severity": {
+    "Important": 50,
+    "Critical": 4,
+    "Moderate": 1
+   },
+   "impact": {
+    "Spoofing": 9,
+    "Information Disclosure": 10,
+    "Remote Code Execution": 22,
+    "Elevation of Privilege": 11,
+    "Denial of Service": 1,
+    "Security Feature Bypass": 2
+   },
+   "exploited": 0,
+   "disclosed": 3,
+   "kev": 2
+  },
+  {
+   "id": "2021-Jun",
+   "date": "2021-06-08",
+   "total": 49,
+   "severity": {
+    "Important": 43,
+    "Critical": 6
+   },
+   "impact": {
+    "Security Feature Bypass": 4,
+    "Remote Code Execution": 18,
+    "Elevation of Privilege": 12,
+    "Information Disclosure": 7,
+    "Denial of Service": 5,
+    "Spoofing": 3
+   },
+   "exploited": 6,
+   "disclosed": 2,
+   "kev": 7
+  },
+  {
+   "id": "2021-Jul",
+   "date": "2021-07-13",
+   "total": 120,
+   "severity": {
+    "Important": 105,
+    "Critical": 13,
+    "Moderate": 2
+   },
+   "impact": {
+    "Remote Code Execution": 46,
+    "Denial of Service": 11,
+    "Spoofing": 8,
+    "Security Feature Bypass": 8,
+    "Elevation of Privilege": 33,
+    "Information Disclosure": 14
+   },
+   "exploited": 4,
+   "disclosed": 9,
+   "kev": 9
+  },
+  {
+   "id": "2021-Aug",
+   "date": "2021-08-10",
+   "total": 45,
+   "severity": {
+    "Important": 38,
+    "Critical": 7
+   },
+   "impact": {
+    "Remote Code Execution": 14,
+    "Elevation of Privilege": 17,
+    "Denial of Service": 2,
+    "Information Disclosure": 8,
+    "Spoofing": 4
+   },
+   "exploited": 1,
+   "disclosed": 3,
+   "kev": 4
+  },
+  {
+   "id": "2021-Sep",
+   "date": "2021-09-14",
+   "total": 60,
+   "severity": {
+    "Important": 57,
+    "Critical": 3
+   },
+   "impact": {
+    "Remote Code Execution": 16,
+    "Elevation of Privilege": 25,
+    "Spoofing": 6,
+    "Information Disclosure": 10,
+    "Denial of Service": 1,
+    "Security Feature Bypass": 2
+   },
+   "exploited": 1,
+   "disclosed": 2,
+   "kev": 7
+  },
+  {
+   "id": "2021-Oct",
+   "date": "2021-10-12",
+   "total": 75,
+   "severity": {
+    "Important": 71,
+    "Critical": 3,
+    "Low": 1
+   },
+   "impact": {
+    "Denial of Service": 5,
+    "Elevation of Privilege": 21,
+    "Information Disclosure": 13,
+    "Spoofing": 9,
+    "Security Feature Bypass": 7,
+    "Remote Code Execution": 20
+   },
+   "exploited": 1,
+   "disclosed": 3,
+   "kev": 3
+  },
+  {
+   "id": "2021-Nov",
+   "date": "2021-11-09",
+   "total": 57,
+   "severity": {
+    "Important": 51,
+    "Critical": 6
+   },
+   "impact": {
+    "Elevation of Privilege": 22,
+    "Remote Code Execution": 15,
+    "Information Disclosure": 11,
+    "Denial of Service": 3,
+    "Tampering": 1,
+    "Spoofing": 3,
+    "Security Feature Bypass": 2
+   },
+   "exploited": 2,
+   "disclosed": 5,
+   "kev": 5
+  },
+  {
+   "id": "2021-Dec",
+   "date": "2021-12-14",
+   "total": 69,
+   "severity": {
+    "Important": 61,
+    "Critical": 8
+   },
+   "impact": {
+    "Elevation of Privilege": 22,
+    "Remote Code Execution": 27,
+    "Information Disclosure": 10,
+    "Denial of Service": 3,
+    "Spoofing": 7
+   },
+   "exploited": 2,
+   "disclosed": 7,
+   "kev": 3
+  },
+  {
+   "id": "2022-Jan",
+   "date": "2022-01-11",
+   "total": 98,
+   "severity": {
+    "Important": 88,
+    "Critical": 9,
+    "Moderate": 1
+   },
+   "impact": {
+    "Elevation of Privilege": 41,
+    "Remote Code Execution": 29,
+    "Information Disclosure": 6,
+    "Denial of Service": 9,
+    "Security Feature Bypass": 10,
+    "Spoofing": 3
+   },
+   "exploited": 2,
+   "disclosed": 7,
+   "kev": 3
+  },
+  {
+   "id": "2022-Feb",
+   "date": "2022-02-08",
+   "total": 48,
+   "severity": {
+    "Important": 48
+   },
+   "impact": {
+    "Remote Code Execution": 16,
+    "Denial of Service": 5,
+    "Spoofing": 3,
+    "Information Disclosure": 6,
+    "Elevation of Privilege": 15,
+    "Security Feature Bypass": 3
+   },
+   "exploited": 0,
+   "disclosed": 1,
+   "kev": 3
+  },
+  {
+   "id": "2022-Mar",
+   "date": "2022-03-08",
+   "total": 71,
+   "severity": {
+    "Important": 68,
+    "Critical": 3
+   },
+   "impact": {
+    "Information Disclosure": 6,
+    "Remote Code Execution": 29,
+    "Elevation of Privilege": 25,
+    "Security Feature Bypass": 3,
+    "Spoofing": 3,
+    "Denial of Service": 4,
+    "Tampering": 1
+   },
+   "exploited": 0,
+   "disclosed": 3,
+   "kev": 0
+  },
+  {
+   "id": "2022-Apr",
+   "date": "2022-04-12",
+   "total": 119,
+   "severity": {
+    "Important": 109,
+    "Critical": 10
+   },
+   "impact": {
+    "Remote Code Execution": 47,
+    "Denial of Service": 9,
+    "Spoofing": 3,
+    "Elevation of Privilege": 47,
+    "Information Disclosure": 13
+   },
+   "exploited": 1,
+   "disclosed": 1,
+   "kev": 2
+  },
+  {
+   "id": "2022-May",
+   "date": "2022-05-10",
+   "total": 77,
+   "severity": {
+    "Critical": 8,
+    "Important": 69
+   },
+   "impact": {
+    "Remote Code Execution": 27,
+    "Denial of Service": 6,
+    "Security Feature Bypass": 4,
+    "Spoofing": 1,
+    "Information Disclosure": 17,
+    "Elevation of Privilege": 22
+   },
+   "exploited": 2,
+   "disclosed": 4,
+   "kev": 3
+  },
+  {
+   "id": "2022-Jun",
+   "date": "2022-06-14",
+   "total": 56,
+   "severity": {
+    "Important": 52,
+    "Unrated": 1,
+    "Critical": 3
+   },
+   "impact": {
+    "Information Disclosure": 11,
+    "Remote Code Execution": 27,
+    "Elevation of Privilege": 12,
+    "Denial of Service": 3,
+    "Security Feature Bypass": 1,
+    "Spoofing": 1
+   },
+   "exploited": 0,
+   "disclosed": 0,
+   "kev": 0
+  },
+  {
+   "id": "2022-Jul",
+   "date": "2022-07-12",
+   "total": 85,
+   "severity": {
+    "Important": 80,
+    "Critical": 4,
+    "Moderate": 1
+   },
+   "impact": {
+    "Information Disclosure": 12,
+    "Elevation of Privilege": 51,
+    "Security Feature Bypass": 4,
+    "Denial of Service": 4,
+    "Remote Code Execution": 12,
+    "Tampering": 2
+   },
+   "exploited": 1,
+   "disclosed": 0,
+   "kev": 1
+  },
+  {
+   "id": "2022-Aug",
+   "date": "2022-08-09",
+   "total": 126,
+   "severity": {
+    "Important": 109,
+    "Critical": 17
+   },
+   "impact": {
+    "Remote Code Execution": 34,
+    "Elevation of Privilege": 65,
+    "Information Disclosure": 12,
+    "Security Feature Bypass": 7,
+    "Denial of Service": 7,
+    "Spoofing": 1
+   },
+   "exploited": 1,
+   "disclosed": 2,
+   "kev": 1
+  },
+  {
+   "id": "2022-Sep",
+   "date": "2022-09-13",
+   "total": 66,
+   "severity": {
+    "Important": 59,
+    "Critical": 7
+   },
+   "impact": {
+    "Elevation of Privilege": 19,
+    "Remote Code Execution": 32,
+    "Denial of Service": 7,
+    "Information Disclosure": 6,
+    "Security Feature Bypass": 1,
+    "Spoofing": 1
+   },
+   "exploited": 3,
+   "disclosed": 3,
+   "kev": 3
+  },
+  {
+   "id": "2022-Oct",
+   "date": "2022-10-11",
+   "total": 84,
+   "severity": {
+    "Critical": 13,
+    "Important": 71
+   },
+   "impact": {
+    "Remote Code Execution": 20,
+    "Denial of Service": 8,
+    "Spoofing": 4,
+    "Elevation of Privilege": 39,
+    "Information Disclosure": 11,
+    "Security Feature Bypass": 2
+   },
+   "exploited": 1,
+   "disclosed": 1,
+   "kev": 2
+  },
+  {
+   "id": "2022-Nov",
+   "date": "2022-11-08",
+   "total": 68,
+   "severity": {
+    "Important": 56,
+    "Critical": 10,
+    "Unrated": 2
+   },
+   "impact": {
+    "Elevation of Privilege": 26,
+    "Denial of Service": 6,
+    "Information Disclosure": 10,
+    "Remote Code Execution": 16,
+    "Spoofing": 3,
+    "Security Feature Bypass": 4,
+    "Defense in Depth": 1
+   },
+   "exploited": 5,
+   "disclosed": 1,
+   "kev": 6
+  },
+  {
+   "id": "2022-Dec",
+   "date": "2022-12-13",
+   "total": 52,
+   "severity": {
+    "Unrated": 4,
+    "Important": 41,
+    "Critical": 6,
+    "Moderate": 1
+   },
+   "impact": {
+    "Remote Code Execution": 23,
+    "Elevation of Privilege": 16,
+    "Information Disclosure": 3,
+    "Denial of Service": 3,
+    "Defense in Depth": 1,
+    "Security Feature Bypass": 2,
+    "Spoofing": 1
+   },
+   "exploited": 1,
+   "disclosed": 1,
+   "kev": 1
+  },
+  {
+   "id": "2023-Jan",
+   "date": "2023-01-10",
+   "total": 100,
+   "severity": {
+    "Unrated": 2,
+    "Important": 86,
+    "Critical": 12
+   },
+   "impact": {
+    "Information Disclosure": 10,
+    "Elevation of Privilege": 39,
+    "Remote Code Execution": 33,
+    "Denial of Service": 10,
+    "Security Feature Bypass": 4,
+    "Spoofing": 2
+   },
+   "exploited": 1,
+   "disclosed": 1,
+   "kev": 1
+  },
+  {
+   "id": "2023-Feb",
+   "date": "2023-02-14",
+   "total": 78,
+   "severity": {
+    "Important": 69,
+    "Critical": 8,
+    "Unrated": 1
+   },
+   "impact": {
+    "Remote Code Execution": 39,
+    "Elevation of Privilege": 12,
+    "Spoofing": 7,
+    "Security Feature Bypass": 2,
+    "Denial of Service": 10,
+    "Information Disclosure": 8
+   },
+   "exploited": 3,
+   "disclosed": 0,
+   "kev": 4
+  },
+  {
+   "id": "2023-Mar",
+   "date": "2023-03-14",
+   "total": 82,
+   "severity": {
+    "Unrated": 2,
+    "Important": 69,
+    "Low": 1,
+    "Critical": 9,
+    "Moderate": 1
+   },
+   "impact": {
+    "Elevation of Privilege": 21,
+    "Information Disclosure": 16,
+    "Spoofing": 10,
+    "Remote Code Execution": 27,
+    "Denial of Service": 4,
+    "Security Feature Bypass": 2
+   },
+   "exploited": 2,
+   "disclosed": 2,
+   "kev": 2
+  },
+  {
+   "id": "2023-Apr",
+   "date": "2023-04-11",
+   "total": 101,
+   "severity": {
+    "Unrated": 2,
+    "Important": 92,
+    "Critical": 7
+   },
+   "impact": {
+    "Elevation of Privilege": 20,
+    "Remote Code Execution": 45,
+    "Denial of Service": 10,
+    "Information Disclosure": 10,
+    "Spoofing": 6,
+    "Security Feature Bypass": 8
+   },
+   "exploited": 1,
+   "disclosed": 0,
+   "kev": 2
+  },
+  {
+   "id": "2023-May",
+   "date": "2023-05-09",
+   "total": 38,
+   "severity": {
+    "Important": 32,
+    "Critical": 6
+   },
+   "impact": {
+    "Security Feature Bypass": 4,
+    "Remote Code Execution": 12,
+    "Denial of Service": 5,
+    "Elevation of Privilege": 8,
+    "Information Disclosure": 7,
+    "Spoofing": 2
+   },
+   "exploited": 2,
+   "disclosed": 2,
+   "kev": 2
+  },
+  {
+   "id": "2023-Jun",
+   "date": "2023-06-13",
+   "total": 84,
+   "severity": {
+    "Unrated": 1,
+    "Important": 75,
+    "Low": 1,
+    "Critical": 6,
+    "Moderate": 1
+   },
+   "impact": {
+    "Remote Code Execution": 38,
+    "Spoofing": 10,
+    "Denial of Service": 10,
+    "Elevation of Privilege": 17,
+    "Information Disclosure": 5,
+    "Security Feature Bypass": 3
+   },
+   "exploited": 0,
+   "disclosed": 0,
+   "kev": 2
+  },
+  {
+   "id": "2023-Jul",
+   "date": "2023-07-11",
+   "total": 133,
+   "severity": {
+    "Important": 122,
+    "Unrated": 2,
+    "Critical": 9
+   },
+   "impact": {
+    "Spoofing": 7,
+    "Elevation of Privilege": 33,
+    "Remote Code Execution": 37,
+    "Security Feature Bypass": 13,
+    "Denial of Service": 22,
+    "Information Disclosure": 19,
+    "Defense in Depth": 1
+   },
+   "exploited": 6,
+   "disclosed": 1,
+   "kev": 5
+  },
+  {
+   "id": "2023-Aug",
+   "date": "2023-08-08",
+   "total": 79,
+   "severity": {
+    "Unrated": 2,
+    "Important": 68,
+    "Critical": 6,
+    "Moderate": 3
+   },
+   "impact": {
+    "Elevation of Privilege": 18,
+    "Remote Code Execution": 23,
+    "Spoofing": 13,
+    "Security Feature Bypass": 3,
+    "Information Disclosure": 10,
+    "Denial of Service": 8,
+    "Defense in Depth": 2
+   },
+   "exploited": 2,
+   "disclosed": 2,
+   "kev": 1
+  },
+  {
+   "id": "2023-Sep",
+   "date": "2023-09-12",
+   "total": 62,
+   "severity": {
+    "Unrated": 1,
+    "Critical": 5,
+    "Important": 55,
+    "Moderate": 1
+   },
+   "impact": {
+    "Elevation of Privilege": 17,
+    "Remote Code Execution": 24,
+    "Denial of Service": 3,
+    "Information Disclosure": 9,
+    "Security Feature Bypass": 3,
+    "Spoofing": 5
+   },
+   "exploited": 2,
+   "disclosed": 1,
+   "kev": 2
+  },
+  {
+   "id": "2023-Oct",
+   "date": "2023-10-10",
+   "total": 107,
+   "severity": {
+    "Low": 2,
+    "Important": 93,
+    "Critical": 12
+   },
+   "impact": {
+    "Denial of Service": 19,
+    "Remote Code Execution": 46,
+    "Elevation of Privilege": 26,
+    "Information Disclosure": 12,
+    "Security Feature Bypass": 3,
+    "Spoofing": 1
+   },
+   "exploited": 3,
+   "disclosed": 5,
+   "kev": 4
+  },
+  {
+   "id": "2023-Nov",
+   "date": "2023-11-14",
+   "total": 59,
+   "severity": {
+    "Important": 56,
+    "Critical": 3
+   },
+   "impact": {
+    "Security Feature Bypass": 6,
+    "Elevation of Privilege": 16,
+    "Remote Code Execution": 15,
+    "Information Disclosure": 7,
+    "Spoofing": 10,
+    "Denial of Service": 5
+   },
+   "exploited": 3,
+   "disclosed": 4,
+   "kev": 4
+  },
+  {
+   "id": "2023-Dec",
+   "date": "2023-12-12",
+   "total": 35,
+   "severity": {
+    "Important": 31,
+    "Critical": 4
+   },
+   "impact": {
+    "Elevation of Privilege": 10,
+    "Spoofing": 6,
+    "Information Disclosure": 6,
+    "Remote Code Execution": 8,
+    "Denial of Service": 5
+   },
+   "exploited": 0,
+   "disclosed": 1,
+   "kev": 0
+  },
+  {
+   "id": "2024-Jan",
+   "date": "2024-01-09",
+   "total": 51,
+   "severity": {
+    "Important": 49,
+    "Critical": 2
+   },
+   "impact": {
+    "Remote Code Execution": 12,
+    "Security Feature Bypass": 7,
+    "Elevation of Privilege": 10,
+    "Information Disclosure": 11,
+    "Spoofing": 3,
+    "Denial of Service": 6
+   },
+   "exploited": 0,
+   "disclosed": 1,
+   "kev": 0
+  },
+  {
+   "id": "2024-Feb",
+   "date": "2024-02-13",
+   "total": 74,
+   "severity": {
+    "Important": 66,
+    "Critical": 5,
+    "Moderate": 2,
+    "Unrated": 1
+   },
+   "impact": {
+    "Denial of Service": 9,
+    "Remote Code Execution": 30,
+    "Spoofing": 10,
+    "Elevation of Privilege": 16,
+    "Information Disclosure": 5,
+    "Security Feature Bypass": 3
+   },
+   "exploited": 4,
+   "disclosed": 0,
+   "kev": 5
+  },
+  {
+   "id": "2024-Mar",
+   "date": "2024-03-12",
+   "total": 62,
+   "severity": {
+    "Important": 60,
+    "Critical": 2
+   },
+   "impact": {
+    "Spoofing": 2,
+    "Security Feature Bypass": 3,
+    "Remote Code Execution": 18,
+    "Denial of Service": 6,
+    "Elevation of Privilege": 25,
+    "Information Disclosure": 7,
+    "Tampering": 1
+   },
+   "exploited": 0,
+   "disclosed": 1,
+   "kev": 2
+  },
+  {
+   "id": "2024-Apr",
+   "date": "2024-04-09",
+   "total": 150,
+   "severity": {
+    "Important": 145,
+    "Moderate": 2,
+    "Critical": 3
+   },
+   "impact": {
+    "Remote Code Execution": 67,
+    "Security Feature Bypass": 29,
+    "Elevation of Privilege": 31,
+    "Denial of Service": 7,
+    "Information Disclosure": 13,
+    "Spoofing": 3
+   },
+   "exploited": 1,
+   "disclosed": 1,
+   "kev": 1
+  },
+  {
+   "id": "2024-May",
+   "date": "2024-05-14",
+   "total": 62,
+   "severity": {
+    "Important": 60,
+    "Critical": 1,
+    "Moderate": 1
+   },
+   "impact": {
+    "Remote Code Execution": 27,
+    "Elevation of Privilege": 18,
+    "Information Disclosure": 7,
+    "Denial of Service": 3,
+    "Security Feature Bypass": 2,
+    "Spoofing": 4,
+    "Tampering": 1
+   },
+   "exploited": 2,
+   "disclosed": 3,
+   "kev": 2
+  },
+  {
+   "id": "2024-Jun",
+   "date": "2024-06-11",
+   "total": 54,
+   "severity": {
+    "Unrated": 2,
+    "Important": 50,
+    "Critical": 2
+   },
+   "impact": {
+    "Elevation of Privilege": 25,
+    "Information Disclosure": 3,
+    "Denial of Service": 5,
+    "Remote Code Execution": 19
+   },
+   "exploited": 0,
+   "disclosed": 1,
+   "kev": 2
+  },
+  {
+   "id": "2024-Jul",
+   "date": "2024-07-09",
+   "total": 146,
+   "severity": {
+    "Important": 136,
+    "Critical": 9,
+    "Moderate": 1
+   },
+   "impact": {
+    "Elevation of Privilege": 29,
+    "Information Disclosure": 9,
+    "Security Feature Bypass": 24,
+    "Spoofing": 7,
+    "Remote Code Execution": 60,
+    "Denial of Service": 17
+   },
+   "exploited": 2,
+   "disclosed": 2,
+   "kev": 3
+  },
+  {
+   "id": "2024-Aug",
+   "date": "2024-08-13",
+   "total": 92,
+   "severity": {
+    "Important": 80,
+    "Critical": 11,
+    "Moderate": 1
+   },
+   "impact": {
+    "Security Feature Bypass": 4,
+    "Spoofing": 7,
+    "Information Disclosure": 8,
+    "Remote Code Execution": 28,
+    "Denial of Service": 6,
+    "Elevation of Privilege": 38,
+    "Tampering": 1
+   },
+   "exploited": 6,
+   "disclosed": 4,
+   "kev": 6
+  },
+  {
+   "id": "2024-Sep",
+   "date": "2024-09-10",
+   "total": 82,
+   "severity": {
+    "Important": 72,
+    "Critical": 9,
+    "Moderate": 1
+   },
+   "impact": {
+    "Remote Code Execution": 24,
+    "Information Disclosure": 11,
+    "Elevation of Privilege": 32,
+    "Denial of Service": 8,
+    "Security Feature Bypass": 4,
+    "Spoofing": 3
+   },
+   "exploited": 5,
+   "disclosed": 2,
+   "kev": 4
+  },
+  {
+   "id": "2024-Oct",
+   "date": "2024-10-08",
+   "total": 124,
+   "severity": {
+    "Unrated": 2,
+    "Important": 114,
+    "Moderate": 1,
+    "Critical": 7
+   },
+   "impact": {
+    "Elevation of Privilege": 29,
+    "Remote Code Execution": 44,
+    "Denial of Service": 26,
+    "Information Disclosure": 8,
+    "Security Feature Bypass": 7,
+    "Spoofing": 7,
+    "Tampering": 1
+   },
+   "exploited": 2,
+   "disclosed": 5,
+   "kev": 3
+  },
+  {
+   "id": "2024-Nov",
+   "date": "2024-11-12",
+   "total": 96,
+   "severity": {
+    "Important": 87,
+    "Critical": 7,
+    "Moderate": 1,
+    "Unrated": 1
+   },
+   "impact": {
+    "Elevation of Privilege": 32,
+    "Denial of Service": 4,
+    "Remote Code Execution": 52,
+    "Security Feature Bypass": 2,
+    "Spoofing": 4,
+    "Information Disclosure": 1,
+    "Defense in Depth": 1
+   },
+   "exploited": 3,
+   "disclosed": 3,
+   "kev": 3
+  },
+  {
+   "id": "2024-Dec",
+   "date": "2024-12-10",
+   "total": 74,
+   "severity": {
+    "Important": 54,
+    "Critical": 19,
+    "Moderate": 1
+   },
+   "impact": {
+    "Elevation of Privilege": 28,
+    "Spoofing": 1,
+    "Information Disclosure": 8,
+    "Remote Code Execution": 31,
+    "Denial of Service": 5,
+    "Defense in Depth": 1
+   },
+   "exploited": 1,
+   "disclosed": 1,
+   "kev": 1
+  },
+  {
+   "id": "2025-Jan",
+   "date": "2025-01-14",
+   "total": 164,
+   "severity": {
+    "Important": 151,
+    "Critical": 13
+   },
+   "impact": {
+    "Information Disclosure": 23,
+    "Security Feature Bypass": 15,
+    "Remote Code Execution": 58,
+    "Elevation of Privilege": 43,
+    "Spoofing": 5,
+    "Denial of Service": 20
+   },
+   "exploited": 3,
+   "disclosed": 5,
+   "kev": 3
+  },
+  {
+   "id": "2025-Feb",
+   "date": "2025-02-11",
+   "total": 60,
+   "severity": {
+    "Important": 54,
+    "Critical": 6
+   },
+   "impact": {
+    "Elevation of Privilege": 21,
+    "Denial of Service": 9,
+    "Remote Code Execution": 23,
+    "Information Disclosure": 1,
+    "Spoofing": 2,
+    "Security Feature Bypass": 2,
+    "Tampering": 1
+   },
+   "exploited": 3,
+   "disclosed": 2,
+   "kev": 3
+  },
+  {
+   "id": "2025-Mar",
+   "date": "2025-03-11",
+   "total": 68,
+   "severity": {
+    "Important": 53,
+    "Unrated": 5,
+    "Critical": 10
+   },
+   "impact": {
+    "Elevation of Privilege": 28,
+    "Remote Code Execution": 24,
+    "Security Feature Bypass": 3,
+    "Spoofing": 3,
+    "Information Disclosure": 4,
+    "Denial of Service": 1
+   },
+   "exploited": 6,
+   "disclosed": 1,
+   "kev": 7
+  },
+  {
+   "id": "2025-Apr",
+   "date": "2025-04-08",
+   "total": 127,
+   "severity": {
+    "Critical": 17,
+    "Important": 110
+   },
+   "impact": {
+    "Remote Code Execution": 32,
+    "Information Disclosure": 19,
+    "Elevation of Privilege": 52,
+    "Denial of Service": 14,
+    "Security Feature Bypass": 9,
+    "Spoofing": 1
+   },
+   "exploited": 1,
+   "disclosed": 0,
+   "kev": 1
+  },
+  {
+   "id": "2025-May",
+   "date": "2025-05-13",
+   "total": 78,
+   "severity": {
+    "Important": 67,
+    "Critical": 11
+   },
+   "impact": {
+    "Spoofing": 3,
+    "Elevation of Privilege": 21,
+    "Information Disclosure": 16,
+    "Remote Code Execution": 29,
+    "Denial of Service": 7,
+    "Security Feature Bypass": 2
+   },
+   "exploited": 5,
+   "disclosed": 2,
+   "kev": 5
+  },
+  {
+   "id": "2025-Jun",
+   "date": "2025-06-10",
+   "total": 70,
+   "severity": {
+    "Important": 57,
+    "Critical": 13
+   },
+   "impact": {
+    "Remote Code Execution": 26,
+    "Elevation of Privilege": 14,
+    "Information Disclosure": 19,
+    "Denial of Service": 6,
+    "Security Feature Bypass": 3,
+    "Spoofing": 2
+   },
+   "exploited": 1,
+   "disclosed": 1,
+   "kev": 2
+  },
+  {
+   "id": "2025-Jul",
+   "date": "2025-07-08",
+   "total": 145,
+   "severity": {
+    "Important": 118,
+    "Critical": 19,
+    "Unrated": 7,
+    "Moderate": 1
+   },
+   "impact": {
+    "Information Disclosure": 18,
+    "Spoofing": 5,
+    "Elevation of Privilege": 58,
+    "Remote Code Execution": 41,
+    "Denial of Service": 6,
+    "Tampering": 1,
+    "Security Feature Bypass": 8
+   },
+   "exploited": 1,
+   "disclosed": 1,
+   "kev": 4
+  },
+  {
+   "id": "2025-Aug",
+   "date": "2025-08-12",
+   "total": 117,
+   "severity": {
+    "Unrated": 3,
+    "Important": 94,
+    "Critical": 19,
+    "Moderate": 1
+   },
+   "impact": {
+    "Denial of Service": 4,
+    "Spoofing": 8,
+    "Elevation of Privilege": 47,
+    "Information Disclosure": 18,
+    "Remote Code Execution": 36,
+    "Tampering": 1
+   },
+   "exploited": 0,
+   "disclosed": 1,
+   "kev": 0
+  },
+  {
+   "id": "2025-Sep",
+   "date": "2025-09-09",
+   "total": 92,
+   "severity": {
+    "Unrated": 1,
+    "Important": 78,
+    "Critical": 13
+   },
+   "impact": {
+    "Information Disclosure": 16,
+    "Elevation of Privilege": 45,
+    "Security Feature Bypass": 3,
+    "Denial of Service": 2,
+    "Remote Code Execution": 24,
+    "Spoofing": 1
+   },
+   "exploited": 0,
+   "disclosed": 2,
+   "kev": 0
+  },
+  {
+   "id": "2025-Oct",
+   "date": "2025-10-14",
+   "total": 186,
+   "severity": {
+    "Critical": 21,
+    "Important": 163,
+    "Moderate": 2
+   },
+   "impact": {
+    "Remote Code Execution": 32,
+    "Elevation of Privilege": 88,
+    "Information Disclosure": 28,
+    "Security Feature Bypass": 11,
+    "Spoofing": 15,
+    "Denial of Service": 11,
+    "Tampering": 1
+   },
+   "exploited": 3,
+   "disclosed": 3,
+   "kev": 4
+  },
+  {
+   "id": "2025-Nov",
+   "date": "2025-11-11",
+   "total": 73,
+   "severity": {
+    "Important": 61,
+    "Critical": 12
+   },
+   "impact": {
+    "Elevation of Privilege": 36,
+    "Information Disclosure": 11,
+    "Remote Code Execution": 18,
+    "Denial of Service": 3,
+    "Spoofing": 3,
+    "Security Feature Bypass": 2
+   },
+   "exploited": 1,
+   "disclosed": 0,
+   "kev": 2
+  },
+  {
+   "id": "2025-Dec",
+   "date": "2025-12-09",
+   "total": 63,
+   "severity": {
+    "Important": 55,
+    "Critical": 8
+   },
+   "impact": {
+    "Elevation of Privilege": 31,
+    "Remote Code Execution": 21,
+    "Information Disclosure": 4,
+    "Spoofing": 4,
+    "Denial of Service": 3
+   },
+   "exploited": 1,
+   "disclosed": 2,
+   "kev": 1
+  },
+  {
+   "id": "2026-Jan",
+   "date": "2026-01-13",
+   "total": 125,
+   "severity": {
+    "Important": 108,
+    "Critical": 17
+   },
+   "impact": {
+    "Elevation of Privilege": 61,
+    "Remote Code Execution": 23,
+    "Tampering": 3,
+    "Information Disclosure": 26,
+    "Security Feature Bypass": 4,
+    "Spoofing": 6,
+    "Denial of Service": 2
+   },
+   "exploited": 2,
+   "disclosed": 2,
+   "kev": 3
+  },
+  {
+   "id": "2026-Feb",
+   "date": "2026-02-10",
+   "total": 60,
+   "severity": {
+    "Important": 52,
+    "Critical": 7,
+    "Moderate": 1
+   },
+   "impact": {
+    "Remote Code Execution": 12,
+    "Denial of Service": 3,
+    "Spoofing": 7,
+    "Information Disclosure": 7,
+    "Elevation of Privilege": 26,
+    "Security Feature Bypass": 5
+   },
+   "exploited": 6,
+   "disclosed": 3,
+   "kev": 6
+  },
+  {
+   "id": "2026-Mar",
+   "date": "2026-03-10",
+   "total": 97,
+   "severity": {
+    "Important": 78,
+    "Critical": 19
+   },
+   "impact": {
+    "Elevation of Privilege": 50,
+    "Remote Code Execution": 20,
+    "Spoofing": 4,
+    "Information Disclosure": 14,
+    "Security Feature Bypass": 2,
+    "Denial of Service": 4,
+    "Tampering": 1
+   },
+   "exploited": 0,
+   "disclosed": 2,
+   "kev": 0
+  },
+  {
+   "id": "2026-Apr",
+   "date": "2026-04-14",
+   "total": 184,
+   "severity": {
+    "Critical": 24,
+    "Important": 157,
+    "Moderate": 3
+   },
+   "impact": {
+    "Remote Code Execution": 23,
+    "Tampering": 2,
+    "Security Feature Bypass": 12,
+    "Information Disclosure": 23,
+    "Elevation of Privilege": 103,
+    "Spoofing": 11,
+    "Denial of Service": 10
+   },
+   "exploited": 2,
+   "disclosed": 1,
+   "kev": 4
+  },
+  {
+   "id": "2026-May",
+   "date": "2026-05-12",
+   "total": 154,
+   "severity": {
+    "Important": 108,
+    "Critical": 45,
+    "Low": 1
+   },
+   "impact": {
+    "Elevation of Privilege": 70,
+    "Remote Code Execution": 37,
+    "Information Disclosure": 16,
+    "Tampering": 3,
+    "Spoofing": 12,
+    "Security Feature Bypass": 7,
+    "Denial of Service": 9
+   },
+   "exploited": 3,
+   "disclosed": 3,
+   "kev": 4
+  },
+  {
+   "id": "2026-Jun",
+   "date": "2026-06-09",
+   "total": 218,
+   "severity": {
+    "Critical": 48,
+    "Important": 170
+   },
+   "impact": {
+    "Elevation of Privilege": 76,
+    "Remote Code Execution": 53,
+    "Spoofing": 27,
+    "Information Disclosure": 31,
+    "Security Feature Bypass": 19,
+    "Tampering": 4,
+    "Denial of Service": 7
+   },
+   "exploited": 0,
+   "disclosed": 4,
+   "kev": 0
+  },
+  {
+   "id": "2026-Jul",
+   "date": "2026-07-14",
+   "total": 596,
+   "severity": {
+    "Critical": 77,
+    "Important": 516,
+    "Moderate": 3
+   },
+   "impact": {
+    "Elevation of Privilege": 263,
+    "Information Disclosure": 105,
+    "Remote Code Execution": 149,
+    "Denial of Service": 35,
+    "Security Feature Bypass": 17,
+    "Tampering": 9,
+    "Spoofing": 18
+   },
+   "exploited": 3,
+   "disclosed": 1,
+   "kev": 5
+  },
+  {
+   "id": "2026-Aug",
+   "date": "2026-08-11",
+   "total": 446,
+   "severity": {
+    "Critical": 83,
+    "Important": 362,
+    "Moderate": 1
+   },
+   "impact": {
+    "Information Disclosure": 93,
+    "Elevation of Privilege": 190,
+    "Remote Code Execution": 115,
+    "Denial of Service": 12,
+    "Security Feature Bypass": 11,
+    "Spoofing": 21,
+    "Tampering": 4
+   },
+   "exploited": 1,
+   "disclosed": 3,
+   "kev": 2
+  },
+  {
+   "id": "2026-Sep",
+   "date": "2026-09-08",
+   "total": 1000,
+   "severity": {
+    "Important": 867,
+    "Critical": 133
+   },
+   "impact": {
+    "Remote Code Execution": 260,
+    "Elevation of Privilege": 452,
+    "Information Disclosure": 177,
+    "Denial of Service": 55,
+    "Spoofing": 17,
+    "Security Feature Bypass": 19,
+    "Tampering": 13
+   },
+   "exploited": 2,
+   "disclosed": 0,
+   "kev": 2
+  },
+  {
+   "id": "2026-Oct",
+   "date": "2026-10-13",
+   "total": 1461,
+   "severity": {
+    "Critical": 96,
+    "Unrated": 1,
+    "Important": 1363,
+    "Moderate": 1
+   },
+   "impact": {
+    "Elevation of Privilege": 684,
+    "Not a Vulnerability": 1,
+    "Remote Code Execution": 343,
+    "Information Disclosure": 261,
+    "Denial of Service": 73,
+    "Security Feature Bypass": 41,
+    "Spoofing": 29,
+    "Tampering": 29
+   },
+   "exploited": 1,
+   "disclosed": 3,
+   "kev": 2
+  },
+  {
+   "id": "2026-Nov",
+   "date": "2026-11-10",
+   "total": 1113,
+   "severity": {
+    "Important": 1032,
+    "Critical": 80,
+    "Moderate": 1
+   },
+   "impact": {
+    "Security Feature Bypass": 27,
+    "Remote Code Execution": 302,
+    "Elevation of Privilege": 543,
+    "Tampering": 11,
+    "Information Disclosure": 158,
+    "Denial of Service": 47,
+    "Spoofing": 24
+   },
+   "exploited": 1,
+   "disclosed": 0,
+   "kev": 2
+  },
+  {
+   "id": "2026-Dec",
+   "date": "2026-12-08",
+   "total": 1336,
+   "severity": {
+    "Unrated": 1,
+    "Important": 1226,
+    "Critical": 109
+   },
+   "impact": {
+    "Defense in Depth": 1,
+    "Elevation of Privilege": 568,
+    "Information Disclosure": 224,
+    "Remote Code Execution": 396,
+    "Spoofing": 28,
+    "Denial of Service": 76,
+    "Tampering": 15,
+    "Security Feature Bypass": 28
+   },
+   "exploited": 4,
+   "disclosed": 3,
+   "kev": 5
+  }
+ ],
+ "years": {
+  "2021": {
+   "total": 866,
+   "critical": 103,
+   "exploited": 27,
+   "kev": 50,
+   "impact": {
+    "Elevation of Privilege": 258,
+    "Spoofing": 61,
+    "Information Disclosure": 125,
+    "Remote Code Execution": 324,
+    "Security Feature Bypass": 41,
+    "Denial of Service": 55,
+    "Tampering": 2
+   },
+   "top_components": [
+    [
+     "Microsoft SharePoint Server",
+     38
+    ],
+    [
+     "Remote Procedure Call Runtime",
+     36
+    ],
+    [
+     "Microsoft Exchange Server",
+     31
+    ],
+    [
+     "Microsoft Excel",
+     25
+    ],
+    [
+     "HEVC Video Extensions",
+     21
+    ],
+    [
+     "Windows DNS Server",
+     18
+    ],
+    [
+     "Windows Event Tracing",
+     17
+    ],
+    [
+     "Windows Kernel",
+     17
+    ],
+    [
+     "Windows Hyper-V",
+     17
+    ],
+    [
+     "Windows Print Spooler",
+     17
+    ]
+   ],
+   "top_cwe": []
+  },
+  "2022": {
+   "total": 950,
+   "critical": 90,
+   "exploited": 17,
+   "kev": 25,
+   "impact": {
+    "Elevation of Privilege": 378,
+    "Remote Code Execution": 312,
+    "Information Disclosure": 113,
+    "Denial of Service": 71,
+    "Security Feature Bypass": 41,
+    "Spoofing": 24,
+    "Tampering": 3,
+    "Defense in Depth": 2
+   },
+   "top_components": [
+    [
+     "Azure Site Recovery",
+     80
+    ],
+    [
+     "Windows Print Spooler",
+     36
+    ],
+    [
+     "Windows Kernel",
+     28
+    ],
+    [
+     "Windows Hyper-V",
+     23
+    ],
+    [
+     "Windows DNS Server",
+     21
+    ],
+    [
+     "Windows Graphics Component",
+     21
+    ],
+    [
+     "Windows Lightweight Directory Access Protocol (LDAP)",
+     20
+    ],
+    [
+     "Microsoft SharePoint Server",
+     19
+    ],
+    [
+     "Microsoft Exchange Server",
+     18
+    ],
+    [
+     "Windows Point-to-Point Tunneling Protocol",
+     16
+    ]
+   ],
+   "top_cwe": [
+    [
+     "CWE-347",
+     1
+    ],
+    [
+     "CWE-476",
+     1
+    ],
+    [
+     "CWE-129",
+     1
+    ],
+    [
+     "CWE-125",
+     1
+    ]
+   ]
+  },
+  "2023": {
+   "total": 958,
+   "critical": 87,
+   "exploited": 25,
+   "kev": 29,
+   "impact": {
+    "Information Disclosure": 119,
+    "Elevation of Privilege": 237,
+    "Remote Code Execution": 347,
+    "Denial of Service": 111,
+    "Security Feature Bypass": 51,
+    "Spoofing": 79,
+    "Defense in Depth": 3
+   },
+   "top_components": [
+    [
+     "Windows Kernel",
+     54
+    ],
+    [
+     "Microsoft PostScript and PCL6 Class Printer Driver",
+     42
+    ],
+    [
+     "Microsoft Message Queuing (MSMQ)",
+     37
+    ],
+    [
+     "Microsoft Exchange Server",
+     26
+    ],
+    [
+     "Microsoft SharePoint Server",
+     24
+    ],
+    [
+     "Remote Procedure Call Runtime",
+     23
+    ],
+    [
+     "Microsoft Dynamics 365 (on-premises)",
+     21
+    ],
+    [
+     "3D Builder",
+     19
+    ],
+    [
+     "Visual Studio",
+     16
+    ],
+    [
+     "Microsoft Office",
+     14
+    ]
+   ],
+   "top_cwe": [
+    [
+     "CWE-122",
+     112
+    ],
+    [
+     "CWE-416",
+     83
+    ],
+    [
+     "CWE-20",
+     68
+    ],
+    [
+     "CWE-125",
+     55
+    ],
+    [
+     "CWE-190",
+     54
+    ],
+    [
+     "CWE-79",
+     40
+    ],
+    [
+     "CWE-59",
+     38
+    ],
+    [
+     "CWE-591",
+     35
+    ],
+    [
+     "CWE-126",
+     34
+    ],
+    [
+     "CWE-502",
+     32
+    ]
+   ]
+  },
+  "2024": {
+   "total": 1067,
+   "critical": 77,
+   "exploited": 26,
+   "kev": 32,
+   "impact": {
+    "Remote Code Execution": 412,
+    "Security Feature Bypass": 85,
+    "Elevation of Privilege": 313,
+    "Information Disclosure": 91,
+    "Spoofing": 51,
+    "Denial of Service": 102,
+    "Tampering": 4,
+    "Defense in Depth": 2
+   },
+   "top_components": [
+    [
+     "Secure Boot",
+     44
+    ],
+    [
+     "SQL Server Native Client OLE DB Provider",
+     37
+    ],
+    [
+     "Windows Kernel",
+     36
+    ],
+    [
+     "Windows Routing and Remote Access Service (RRAS)",
+     36
+    ],
+    [
+     "Windows Mobile Broadband Driver",
+     34
+    ],
+    [
+     "SQL Server Native Client",
+     29
+    ],
+    [
+     "Microsoft OLE DB Driver for SQL Server",
+     26
+    ],
+    [
+     "Microsoft WDAC OLE DB provider for SQL Server",
+     24
+    ],
+    [
+     "Windows Hyper-V",
+     19
+    ],
+    [
+     "Windows Remote Desktop Licensing Service",
+     15
+    ]
+   ],
+   "top_cwe": [
+    [
+     "CWE-122",
+     202
+    ],
+    [
+     "CWE-416",
+     107
+    ],
+    [
+     "CWE-125",
+     77
+    ],
+    [
+     "CWE-20",
+     69
+    ],
+    [
+     "CWE-190",
+     48
+    ],
+    [
+     "CWE-284",
+     48
+    ],
+    [
+     "CWE-59",
+     36
+    ],
+    [
+     "CWE-822",
+     29
+    ],
+    [
+     "CWE-400",
+     27
+    ],
+    [
+     "CWE-693",
+     26
+    ]
+   ]
+  },
+  "2025": {
+   "total": 1243,
+   "critical": 162,
+   "exploited": 25,
+   "kev": 32,
+   "impact": {
+    "Information Disclosure": 177,
+    "Security Feature Bypass": 58,
+    "Remote Code Execution": 364,
+    "Elevation of Privilege": 484,
+    "Spoofing": 52,
+    "Denial of Service": 86,
+    "Tampering": 4
+   },
+   "top_components": [
+    [
+     "Windows Routing and Remote Access Service (RRAS)",
+     67
+    ],
+    [
+     "Microsoft Excel",
+     66
+    ],
+    [
+     "Microsoft Office",
+     41
+    ],
+    [
+     "Windows Telephony Service",
+     39
+    ],
+    [
+     "Microsoft Word",
+     25
+    ],
+    [
+     "Windows Digital Media",
+     22
+    ],
+    [
+     "Windows Kernel",
+     20
+    ],
+    [
+     "Windows Hyper-V",
+     19
+    ],
+    [
+     "Windows Graphics Component",
+     17
+    ],
+    [
+     "Windows BitLocker",
+     16
+    ]
+   ],
+   "top_cwe": [
+    [
+     "CWE-416",
+     227
+    ],
+    [
+     "CWE-122",
+     169
+    ],
+    [
+     "CWE-125",
+     118
+    ],
+    [
+     "CWE-284",
+     65
+    ],
+    [
+     "CWE-362",
+     60
+    ],
+    [
+     "CWE-20",
+     47
+    ],
+    [
+     "CWE-200",
+     42
+    ],
+    [
+     "CWE-822",
+     36
+    ],
+    [
+     "CWE-400",
+     33
+    ],
+    [
+     "CWE-126",
+     30
+    ]
+   ]
+  },
+  "2026": {
+   "total": 6790,
+   "critical": 738,
+   "exploited": 25,
+   "kev": 35,
+   "impact": {
+    "Elevation of Privilege": 3086,
+    "Remote Code Execution": 1733,
+    "Tampering": 94,
+    "Information Disclosure": 1135,
+    "Security Feature Bypass": 192,
+    "Spoofing": 204,
+    "Denial of Service": 333,
+    "Not a Vulnerability": 1,
+    "Defense in Depth": 1
+   },
+   "top_components": [
+    [
+     "Microsoft Office Excel",
+     251
+    ],
+    [
+     "Microsoft Office Word",
+     208
+    ],
+    [
+     "Windows Kernel",
+     178
+    ],
+    [
+     "Microsoft SQL Server",
+     161
+    ],
+    [
+     "Microsoft Office SharePoint",
+     127
+    ],
+    [
+     "Microsoft Excel",
+     123
+    ],
+    [
+     "Windows Hyper-V",
+     111
+    ],
+    [
+     "Microsoft Office",
+     111
+    ],
+    [
+     "Windows NTFS",
+     104
+    ],
+    [
+     "Windows Installer",
+     98
+    ]
+   ],
+   "top_cwe": [
+    [
+     "CWE-122",
+     1557
+    ],
+    [
+     "CWE-416",
+     1357
+    ],
+    [
+     "CWE-125",
+     737
+    ],
+    [
+     "CWE-362",
+     326
+    ],
+    [
+     "CWE-822",
+     225
+    ],
+    [
+     "CWE-190",
+     214
+    ],
+    [
+     "CWE-121",
+     186
+    ],
+    [
+     "CWE-908",
+     143
+    ],
+    [
+     "CWE-415",
+     124
+    ],
+    [
+     "CWE-126",
+     121
+    ]
+   ]
+  }
+ },
+ "kev": {
+  "n": 203,
+  "median_days": 6,
+  "buckets": {
+   "before patch": 4,
+   "0-7 days": 99,
+   "8-30 days": 21,
+   "31-90 days": 21,
+   "91+ days": 58
+  }
+ },
+ "exploitability": [
+  {
+   "label": "Exploitation Less Likely",
+   "n": 9089,
+   "exploited_at_release": 1,
+   "kev": 30
+  },
+  {
+   "label": "Exploitation Unlikely",
+   "n": 1342,
+   "exploited_at_release": 0,
+   "kev": 1
+  },
+  {
+   "label": "Exploitation More Likely",
+   "n": 957,
+   "exploited_at_release": 2,
+   "kev": 33
+  },
+  {
+   "label": "N/A",
+   "n": 258,
+   "exploited_at_release": 0,
+   "kev": 0
+  },
+  {
+   "label": "Exploitation Detected",
+   "n": 141,
+   "exploited_at_release": 141,
+   "kev": 136
+  },
+  {
+   "label": "Not rated",
+   "n": 87,
+   "exploited_at_release": 1,
+   "kev": 3
+  }
+ ]
+}
