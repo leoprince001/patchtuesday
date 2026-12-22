@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-17T00:30:02+00:00",
+ "generated": "2026-12-22T23:27:32+00:00",
  "scope": "Microsoft CVEs only (Edge/Chromium and Azure Linux entries excluded)",
- "total_cves": 11874,
- "excluded": 27855,
+ "total_cves": 11886,
+ "excluded": 28715,
  "months": [
   {
    "id": "2021-Jan",
@@ -1453,18 +1453,18 @@
   {
    "id": "2026-Oct",
    "date": "2026-10-13",
-   "total": 1461,
+   "total": 1464,
    "severity": {
+    "Important": 1366,
     "Critical": 96,
     "Unrated": 1,
-    "Important": 1363,
     "Moderate": 1
    },
    "impact": {
+    "Information Disclosure": 261,
     "Elevation of Privilege": 684,
     "Not a Vulnerability": 1,
     "Remote Code Execution": 343,
-    "Information Disclosure": 261,
     "Denial of Service": 73,
     "Security Feature Bypass": 41,
     "Spoofing": 29,
@@ -1484,11 +1484,11 @@
     "Moderate": 1
    },
    "impact": {
-    "Security Feature Bypass": 27,
+    "Information Disclosure": 158,
     "Remote Code Execution": 302,
     "Elevation of Privilege": 543,
     "Tampering": 11,
-    "Information Disclosure": 158,
+    "Security Feature Bypass": 27,
     "Denial of Service": 47,
     "Spoofing": 24
    },
@@ -1499,18 +1499,18 @@
   {
    "id": "2026-Dec",
    "date": "2026-12-08",
-   "total": 1336,
+   "total": 1345,
    "severity": {
     "Unrated": 1,
     "Important": 1226,
-    "Critical": 109
+    "Critical": 118
    },
    "impact": {
     "Defense in Depth": 1,
-    "Elevation of Privilege": 568,
-    "Information Disclosure": 224,
+    "Elevation of Privilege": 571,
+    "Information Disclosure": 228,
     "Remote Code Execution": 396,
-    "Spoofing": 28,
+    "Spoofing": 30,
     "Denial of Service": 76,
     "Tampering": 15,
     "Security Feature Bypass": 28
@@ -1954,17 +1954,17 @@
    ]
   },
   "2026": {
-   "total": 6790,
-   "critical": 738,
+   "total": 6802,
+   "critical": 747,
    "exploited": 25,
    "kev": 35,
    "impact": {
-    "Elevation of Privilege": 3086,
+    "Elevation of Privilege": 3089,
     "Remote Code Execution": 1733,
     "Tampering": 94,
-    "Information Disclosure": 1135,
+    "Information Disclosure": 1139,
     "Security Feature Bypass": 192,
-    "Spoofing": 204,
+    "Spoofing": 206,
     "Denial of Service": 333,
     "Not a Vulnerability": 1,
     "Defense in Depth": 1
@@ -2069,7 +2069,7 @@
  "exploitability": [
   {
    "label": "Exploitation Less Likely",
-   "n": 9089,
+   "n": 9091,
    "exploited_at_release": 1,
    "kev": 30
   },
@@ -2087,7 +2087,7 @@
   },
   {
    "label": "N/A",
-   "n": 258,
+   "n": 264,
    "exploited_at_release": 0,
    "kev": 0
   },
@@ -2099,7 +2099,7 @@
   },
   {
    "label": "Not rated",
-   "n": 87,
+   "n": 91,
    "exploited_at_release": 1,
    "kev": 3
   }
