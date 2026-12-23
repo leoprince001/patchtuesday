@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-22T23:27:32+00:00",
+ "generated": "2026-12-23T23:24:25+00:00",
  "scope": "Microsoft CVEs only (Edge/Chromium and Azure Linux entries excluded)",
- "total_cves": 11886,
- "excluded": 28715,
+ "total_cves": 11887,
+ "excluded": 28768,
  "months": [
   {
    "id": "2021-Jan",
@@ -1455,14 +1455,14 @@
    "date": "2026-10-13",
    "total": 1464,
    "severity": {
-    "Important": 1366,
     "Critical": 96,
+    "Important": 1366,
     "Unrated": 1,
     "Moderate": 1
    },
    "impact": {
-    "Information Disclosure": 261,
     "Elevation of Privilege": 684,
+    "Information Disclosure": 261,
     "Not a Vulnerability": 1,
     "Remote Code Execution": 343,
     "Denial of Service": 73,
@@ -1499,24 +1499,24 @@
   {
    "id": "2026-Dec",
    "date": "2026-12-08",
-   "total": 1345,
+   "total": 1346,
    "severity": {
     "Unrated": 1,
-    "Important": 1226,
+    "Important": 1227,
     "Critical": 118
    },
    "impact": {
     "Defense in Depth": 1,
+    "Spoofing": 31,
     "Elevation of Privilege": 571,
     "Information Disclosure": 228,
     "Remote Code Execution": 396,
-    "Spoofing": 30,
     "Denial of Service": 76,
     "Tampering": 15,
     "Security Feature Bypass": 28
    },
    "exploited": 4,
-   "disclosed": 3,
+   "disclosed": 4,
    "kev": 5
   }
  ],
@@ -1954,7 +1954,7 @@
    ]
   },
   "2026": {
-   "total": 6802,
+   "total": 6803,
    "critical": 747,
    "exploited": 25,
    "kev": 35,
@@ -1964,7 +1964,7 @@
     "Tampering": 94,
     "Information Disclosure": 1139,
     "Security Feature Bypass": 192,
-    "Spoofing": 206,
+    "Spoofing": 207,
     "Denial of Service": 333,
     "Not a Vulnerability": 1,
     "Defense in Depth": 1
@@ -2069,7 +2069,7 @@
  "exploitability": [
   {
    "label": "Exploitation Less Likely",
-   "n": 9091,
+   "n": 9092,
    "exploited_at_release": 1,
    "kev": 30
   },
